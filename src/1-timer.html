@@ -1,20 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Завдання 1. Таймер зворотного відліку</title>
-    <link rel="stylesheet" href="./css/styles.css" />
-  </head>
-  <body>
-    <main>
-      <div class="container">
-        <a class="back-link" href="./index.html">Go back</a>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Завдання 1. Таймер зворотного відліку</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+<main>
+  <div class="container">
+    <a class="back-link" href="./index.html">Go back</a>
 
+    <div class="timer-controls">
+      <input type="text" id="datetime-picker" class="timer-controls__input" value="" readonly />
+      <button type="button" class="timer-controls__btn" data-start>Start</button>
+    </div>
+
+    <div class="timer">
+      <div class="timer__field">
+        <span class="timer__value" data-days>00</span>
+        <span class="timer__label">Days</span>
       </div>
-    </main>
+      <div class="timer__field">
+        <span class="timer__value" data-hours>00</span>
+        <span class="timer__label">Hours</span>
+      </div>
+      <div class="timer__field">
+        <span class="timer__value" data-minutes>00</span>
+        <span class="timer__label">Minutes</span>
+      </div>
+      <div class="timer__field">
+        <span class="timer__value" data-seconds>00</span>
+        <span class="timer__label">Seconds</span>
+      </div>
+    </div>
 
-    <script type="module" src="./js/1-timer.js"></script>
-  </body>
+  </div>
+</main>
+
+<script type="module" src="./js/1-timer.js"></script>
+</body>
 </html>
